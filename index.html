@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Remove this line once the site has real details and should appear in Google: -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kinderarztpraxis in Berlin</title>
+  <meta name="description" content="Kinder- und Jugendarztpraxis in Berlin – Vorsorgeuntersuchungen, Impfungen, Akutsprechstunde.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23e8735a'/><path d='M32 46s-14-8.5-14-18a8 8 0 0 1 14-5.3A8 8 0 0 1 46 28c0 9.5-14 18-14 18z' fill='%23fff'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+
+  <div class="draft-banner" id="draft-banner" hidden>
+    <span data-i18n="draft">Entwurf – Platzhalter-Website. Angaben sind noch nicht echt.</span>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M32 46s-14-8.5-14-18a8 8 0 0 1 14-5.3A8 8 0 0 1 46 28c0 9.5-14 18-14 18z"/></svg>
+        <span>
+          <strong data-field="name"></strong>
+          <small data-field="doctor"></small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
+        <a href="#sprechzeiten" data-i18n="nav.hours">Sprechzeiten</a>
+        <a href="#praxis" data-i18n="nav.about">Praxis</a>
+        <a href="#anfahrt" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+        <a class="btn btn-small" data-href="tel" data-i18n="callShort">Anrufen</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Kinder- und Jugendmedizin in Berlin</p>
+          <h1 data-i18n="hero.title">Gut aufgehoben – vom ersten Tag bis zur Volljährigkeit.</h1>
+          <p class="lead" data-i18n="hero.lead">Wir begleiten Ihr Kind mit Ruhe, Zeit und Erfahrung: bei Vorsorge, Impfungen und wenn es krank ist.</p>
+          <div class="hero-cta">
+            <a class="btn" id="book-btn" data-i18n="book">Termin vereinbaren</a>
+            <a class="btn btn-ghost" data-href="tel"><span data-i18n="call">Anrufen:</span>&nbsp;<span data-field="phone"></span></a>
+          </div>
+          <p class="new-patients" id="new-patients" data-i18n="newPatients">Wir nehmen neue Patientinnen und Patienten auf.</p>
+        </div>
+        <aside class="hero-card" aria-labelledby="today-h">
+          <h2 id="today-h" data-i18n="today">Heute</h2>
+          <p class="today-status" id="today-status"></p>
+          <dl class="mini">
+            <dt data-i18n="addressLabel">Adresse</dt>
+            <dd><span data-field="address.street"></span>, <span data-field="address.zip"></span> <span data-field="address.city"></span></dd>
+            <dt data-i18n="insuranceLabel">Versicherung</dt>
+            <dd data-field="insurance"></dd>
+          </dl>
+        </aside>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 40 480 40 720 0s480-40 720 0v40H0z"/></svg>
+    </section>
+
+    <div class="wrap">
+      <div class="notice" id="notice" role="status" hidden>
+        <strong data-i18n="noticeLabel">Aktueller Hinweis:</strong> <span data-field="notice"></span>
+      </div>
+    </div>
+
+    <section class="section" id="leistungen" aria-labelledby="services-h">
+      <div class="wrap">
+        <h2 id="services-h" data-i18n="services.title">Unsere Leistungen</h2>
+        <p class="section-lead" data-i18n="services.lead">Alles, was Kinder und Jugendliche für ein gesundes Aufwachsen brauchen.</p>
+        <div class="cards">
+          <article class="card c1"><span class="ico" aria-hidden="true">🩺</span><h3 data-i18n="s1.t">Vorsorge (U1–U9, J1)</h3><p data-i18n="s1.d">Alle Früherkennungsuntersuchungen nach dem gelben U-Heft, plus J1 für Jugendliche.</p></article>
+          <article class="card c2"><span class="ico" aria-hidden="true">💉</span><h3 data-i18n="s2.t">Impfungen</h3><p data-i18n="s2.d">Impfberatung und alle von der STIKO empfohlenen Impfungen.</p></article>
+          <article class="card c3"><span class="ico" aria-hidden="true">🤒</span><h3 data-i18n="s3.t">Akutsprechstunde</h3><p data-i18n="s3.d">Wenn Ihr Kind krank ist, sehen wir es am selben Tag. Bitte rufen Sie vorher an.</p></article>
+          <article class="card c4"><span class="ico" aria-hidden="true">👶</span><h3 data-i18n="s4.t">Neugeborene & Säuglinge</h3><p data-i18n="s4.d">Beratung zu Ernährung, Schlaf und Entwicklung in den ersten Lebensmonaten.</p></article>
+          <article class="card c5"><span class="ico" aria-hidden="true">🌱</span><h3 data-i18n="s5.t">Entwicklung</h3><p data-i18n="s5.d">Hör- und Sehtests, Entwicklungsdiagnostik, Beratung bei Auffälligkeiten.</p></article>
+          <article class="card c6"><span class="ico" aria-hidden="true">📋</span><h3 data-i18n="s6.t">Atteste & Bescheinigungen</h3><p data-i18n="s6.d">Kita- und Schulbescheinigungen, Sportatteste, Krankmeldungen für Eltern.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="sprechzeiten" aria-labelledby="hours-h">
+      <div class="wrap two-col">
+        <div>
+          <h2 id="hours-h" data-i18n="hours.title">Sprechzeiten</h2>
+          <table class="hours" id="hours-table"><tbody></tbody></table>
+          <p class="note" data-field="hoursNote"></p>
+        </div>
+        <div>
+          <h2 data-i18n="visit.title">Ihr Besuch</h2>
+          <p data-i18n="visit.lead">Bitte bringen Sie zu jedem Termin mit:</p>
+          <ul class="checklist">
+            <li data-i18n="visit.1">Versichertenkarte Ihres Kindes</li>
+            <li data-i18n="visit.2">Gelbes Kinder-Untersuchungsheft (U-Heft)</li>
+            <li data-i18n="visit.3">Impfpass</li>
+            <li data-i18n="visit.4">Bei Erstbesuch: Arztbriefe und Befunde, falls vorhanden</li>
+          </ul>
+          <p class="note" data-i18n="visit.sick">Hat Ihr Kind Fieber, einen Ausschlag oder Durchfall? Bitte melden Sie sich an der Anmeldung, damit wir andere Kinder schützen können.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="praxis" aria-labelledby="about-h">
+      <div class="wrap two-col about">
+        <div class="portrait" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96"/><circle class="p-head" cx="100" cy="82" r="34"/><path class="p-body" d="M40 176c8-34 32-52 60-52s52 18 60 52"/></svg>
+        </div>
+        <div>
+          <h2 id="about-h" data-i18n="about.title">Über die Praxis</h2>
+          <p class="doctor-name"><strong data-field="doctor"></strong><br><span data-field="specialty"></span></p>
+          <p data-field="bio"></p>
+          <dl class="facts">
+            <dt data-i18n="languagesLabel">Sprachen</dt><dd data-field="languages"></dd>
+            <dt data-i18n="insuranceLabel">Versicherung</dt><dd data-field="insurance"></dd>
+            <dt data-i18n="accessLabel">Zugang</dt><dd data-field="address.floor"></dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="anfahrt" aria-labelledby="contact-h">
+      <div class="wrap two-col">
+        <div>
+          <h2 id="contact-h" data-i18n="contact.title">Kontakt & Anfahrt</h2>
+          <address>
+            <strong data-field="name"></strong><br>
+            <span data-field="address.street"></span><br>
+            <span data-field="address.zip"></span> <span data-field="address.city"></span>
+          </address>
+          <ul class="contact-list">
+            <li><span data-i18n="phoneLabel">Telefon</span>: <a data-href="tel" data-field="phone"></a></li>
+            <li id="fax-row"><span>Fax</span>: <span data-field="fax"></span></li>
+            <li id="email-row"><span data-i18n="emailLabel">E-Mail</span>: <a data-href="mailto" data-field="email"></a></li>
+          </ul>
+          <p><strong data-i18n="transitLabel">Öffentliche Verkehrsmittel:</strong> <span data-field="transit"></span></p>
+          <a class="btn btn-ghost" id="map-link" target="_blank" rel="noopener" data-i18n="map">Auf der Karte ansehen ↗</a>
+          <p class="note" data-i18n="emailNote">Bitte senden Sie keine Gesundheitsdaten per E-Mail. Für Termine rufen Sie uns bitte an.</p>
+        </div>
+        <div class="emergency" aria-labelledby="emerg-h">
+          <h2 id="emerg-h" data-i18n="emerg.title">Außerhalb der Sprechzeiten</h2>
+          <ul>
+            <li><a href="tel:112"><strong>112</strong></a> <span data-i18n="emerg.112">Lebensbedrohlicher Notfall – Rettungsdienst</span></li>
+            <li><a href="tel:116117"><strong>116 117</strong></a> <span data-i18n="emerg.116">Ärztlicher Bereitschaftsdienst, wenn die Praxis geschlossen ist</span></li>
+            <li><a href="tel:+493019240"><strong>030 19240</strong></a> <span data-i18n="emerg.poison">Giftnotruf Berlin, rund um die Uhr</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> <span data-field="name"></span></p>
+      <nav aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html" data-i18n="privacy">Datenschutz</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

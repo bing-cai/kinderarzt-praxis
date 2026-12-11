@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A – Messlatte</title>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+<div class="draft" id="draft-banner" hidden><span data-i18n="draft"></span></div>
+<header class="wrap top">
+  <a class="brand" href="#main"><strong data-field="name"></strong></a>
+  <nav>
+    <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
+    <a href="#sprechzeiten" data-i18n="nav.hours">Sprechzeiten</a>
+    <a href="#praxis" data-i18n="nav.about">Praxis</a>
+    <a href="#anfahrt" data-i18n="nav.contact">Kontakt</a>
+    <button class="lang" id="lang-toggle" type="button">EN</button>
+  </nav>
+</header>
+<script>window.COPY={"de": {"hero.title": "Jeden Zentimeter begleitet.", "hero.lead": "Vom ersten Tag bis zur J1: Vorsorge, Impfungen und Hilfe, wenn Ihr Kind krank ist.", "book": "Termin vereinbaren"}, "en": {"hero.title": "With you for every centimetre.", "hero.lead": "From the first day to the J1: check-ups, vaccinations and help when your child is ill."}, "tr": {"hero.title": "Her santimde yanınızdayız.", "hero.lead": "İlk günden J1'e kadar: sağlık kontrolleri, aşılar ve çocuğunuz hastalandığında yardım."}};</script>
+<main id="main">
+<section class="wrap hero">
+  <div><h1 data-i18n="hero.title"></h1><p class="lead" data-i18n="hero.lead"></p><p class="cta"><a class="btn" id="book-btn" data-i18n="book"></a> <a class="btn alt" data-href="tel"><span data-i18n="call"></span>&nbsp;<span data-field="phone"></span></a></p>
+<p class="newp" id="new-patients" data-i18n="newPatients"></p><p class="status" id="today-status"></p></div>
+  <div class="chart">
+    <h2 id="q"></h2>
+    <label for="age" id="age-label"></label>
+    <output id="age-out" for="age"></output>
+    <input type="range" id="age" min="0" max="100" value="30">
+    <div class="result" aria-live="polite"><strong id="u-name"></strong><span id="u-when"></span><p id="u-what"></p></div>
+  </div>
+</section>
+<div class="wrap"><p class="notice" id="notice" hidden><strong data-i18n="noticeLabel"></strong> <span data-field="notice"></span></p></div>
+<section class="wrap" id="leistungen"><h2 data-i18n="services.title"></h2><ul class="ruler"><li class="s1"><h3 data-i18n="s1.t"></h3><p data-i18n="s1.d"></p></li><li class="s2"><h3 data-i18n="s2.t"></h3><p data-i18n="s2.d"></p></li><li class="s3"><h3 data-i18n="s3.t"></h3><p data-i18n="s3.d"></p></li><li class="s4"><h3 data-i18n="s4.t"></h3><p data-i18n="s4.d"></p></li><li class="s5"><h3 data-i18n="s5.t"></h3><p data-i18n="s5.d"></p></li><li class="s6"><h3 data-i18n="s6.t"></h3><p data-i18n="s6.d"></p></li></ul></section>
+<section class="band" id="sprechzeiten"><div class="wrap cols"><div><h2 data-i18n="hours.title"></h2><table class="hours" id="hours-table"><tbody></tbody></table><p data-field="hoursNote"></p></div><div><h2 data-i18n="visit.title"></h2><p data-i18n="visit.lead"></p><ul class="bring"><li data-i18n="visit.1"></li><li data-i18n="visit.2"></li><li data-i18n="visit.3"></li><li data-i18n="visit.4"></li></ul><p data-i18n="visit.sick"></p></div></div></section>
+<section class="wrap cols" id="praxis"><div><h2 data-i18n="about.title"></h2><p><strong data-field="doctor"></strong><br><span data-field="specialty"></span></p><p data-field="bio"></p>
+<dl><dt data-i18n="languagesLabel"></dt><dd data-field="languages"></dd><dt data-i18n="insuranceLabel"></dt><dd data-field="insurance"></dd><dt data-i18n="accessLabel"></dt><dd data-field="address.floor"></dd></dl></div><div class="em"><h2 data-i18n="emerg.title"></h2><ul class="emerg"><li><a href="tel:112">112</a> <span data-i18n="emerg.112"></span></li><li><a href="tel:116117">116 117</a> <span data-i18n="emerg.116"></span></li><li><a href="tel:+493019240">030 19240</a> <span data-i18n="emerg.poison"></span></li></ul></div></section>
+<section class="wrap" id="anfahrt"><h2 data-i18n="contact.title"></h2>
+<address><span data-field="address.street"></span><br><span data-field="address.zip"></span> <span data-field="address.city"></span></address>
+<ul><li><span data-i18n="phoneLabel"></span>: <a data-href="tel" data-field="phone"></a></li><li id="fax-row">Fax: <span data-field="fax"></span></li><li id="email-row"><span data-i18n="emailLabel"></span>: <a data-href="mailto" data-field="email"></a></li></ul>
+<p><strong data-i18n="transitLabel"></strong> <span data-field="transit"></span></p>
+<p><a id="map-link" target="_blank" rel="noopener" data-i18n="map"></a></p><p class="small" data-i18n="emailNote"></p></section>
+</main>
+<footer class="wrap foot"><span>© <span id="year"></span> <span data-field="name"></span></span><span><a href="../../impressum.html">Impressum</a> &nbsp; <a href="../../datenschutz.html" data-i18n="privacy"></a> &nbsp; <a href="../">Designs</a></span></footer>
+<script src="../../config.js"></script>
+<script src="age.js"></script>
+<script src="../../main.js"></script>
+</body></html>

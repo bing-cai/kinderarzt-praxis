@@ -14,6 +14,10 @@ Website template for a paediatric practice in Berlin. It's plain HTML, CSS and J
 ## Notes
 
 - No cookies, no tracking, no Google Fonts or Google Maps embeds, which avoids common GDPR problems in Germany.
-- The language toggle (DE/EN) remembers the choice in the browser only.
+- The language menu (DE/EN/TR) remembers the choice in the browser only.
 - "Open now / closed" in the header card is calculated from `hours` in Berlin time.
 - Preview locally by opening `index.html` in a browser.
+
+## Designs
+
+`designs/` holds three alternative looks (A, B, C). They read the same `config.js`.

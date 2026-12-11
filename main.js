@@ -38,7 +38,6 @@
       privacy: "Datenschutz",
       openNow: "Jetzt geöffnet", openUntil: "bis", closedNow: "Jetzt geschlossen", opensAt: "öffnet um", closedToday: "Heute geschlossen",
       days: { mo: "Montag", tu: "Dienstag", we: "Mittwoch", th: "Donnerstag", fr: "Freitag", sa: "Samstag", su: "Sonntag" },
-      langBtn: "EN", langLabel: "Switch to English",
     },
     en: {
       skip: "Skip to content",
@@ -75,14 +74,87 @@
       privacy: "Privacy",
       openNow: "Open now", openUntil: "until", closedNow: "Closed now", opensAt: "opens at", closedToday: "Closed today",
       days: { mo: "Monday", tu: "Tuesday", we: "Wednesday", th: "Thursday", fr: "Friday", sa: "Saturday", su: "Sunday" },
-      langBtn: "DE", langLabel: "Auf Deutsch wechseln",
     },
+    tr: {
+  "skip": "İçeriğe geç",
+  "draft": "Taslak – örnek web sitesi. Bilgiler henüz gerçek değil.",
+  "nav.services": "Hizmetler",
+  "nav.hours": "Saatler",
+  "nav.about": "Hakkımızda",
+  "nav.contact": "İletişim",
+  "callShort": "Ara",
+  "call": "Arayın:",
+  "book": "Randevu alın",
+  "hero.eyebrow": "Berlin'de çocuk sağlığı",
+  "hero.title": "Güvenli ellerde – ilk günden yetişkinliğe kadar.",
+  "hero.lead": "Çocuğunuza sakinlikle, zaman ayırarak ve deneyimle eşlik ediyoruz: sağlık kontrollerinde, aşılarda ve hastalandığında.",
+  "newPatients": "Yeni hasta kabul ediyoruz.",
+  "today": "Bugün",
+  "addressLabel": "Adres",
+  "insuranceLabel": "Sigorta",
+  "noticeLabel": "Duyuru:",
+  "services.title": "Hizmetlerimiz",
+  "services.lead": "Çocukların ve gençlerin sağlıklı büyümesi için gereken her şey.",
+  "s1.t": "Sağlık kontrolleri (U1–U9, J1)",
+  "s1.d": "Sarı U-Heft'teki tüm erken tanı muayeneleri ve gençler için J1.",
+  "s2.t": "Aşılar",
+  "s2.d": "Aşı danışmanlığı ve STIKO'nun önerdiği tüm aşılar.",
+  "s3.t": "Acil muayene saati",
+  "s3.d": "Çocuğunuz hastaysa aynı gün görürüz. Lütfen önce arayın.",
+  "s4.t": "Yenidoğanlar ve bebekler",
+  "s4.d": "İlk aylarda beslenme, uyku ve gelişim danışmanlığı.",
+  "s5.t": "Gelişim",
+  "s5.d": "İşitme ve görme testleri, gelişim değerlendirmesi, bir sorun fark edildiğinde danışmanlık.",
+  "s6.t": "Rapor ve belgeler",
+  "s6.d": "Kita ve okul belgeleri, spor raporları, ebeveynler için hastalık raporu.",
+  "hours.title": "Muayene saatleri",
+  "closed": "kapalı",
+  "visit.title": "Ziyaretiniz",
+  "visit.lead": "Lütfen her randevuya şunları getirin:",
+  "visit.1": "Çocuğunuzun sağlık sigortası kartı",
+  "visit.2": "Sarı muayene defteri (U-Heft)",
+  "visit.3": "Aşı karnesi (Impfpass)",
+  "visit.4": "İlk ziyarette: varsa doktor mektupları ve sonuçlar",
+  "visit.sick": "Çocuğunuzda ateş, döküntü veya ishal mi var? Diğer çocukları koruyabilmemiz için lütfen kayıt masasına bildirin.",
+  "about.title": "Muayenehanemiz",
+  "languagesLabel": "Diller",
+  "accessLabel": "Erişim",
+  "contact.title": "İletişim ve ulaşım",
+  "phoneLabel": "Telefon",
+  "emailLabel": "E-posta",
+  "transitLabel": "Toplu taşıma:",
+  "map": "Haritada gör ↗",
+  "emailNote": "Lütfen e-postayla sağlık bilgisi göndermeyin. Randevu için bizi arayın.",
+  "emerg.title": "Muayene saatleri dışında",
+  "emerg.112": "Hayati tehlike – ambulans",
+  "emerg.116": "Muayenehane kapalıyken nöbetçi doktor hizmeti",
+  "emerg.poison": "Berlin zehir danışma hattı, 7/24",
+  "privacy": "Gizlilik",
+  "openNow": "Şu an açık",
+  "openUntil": "– kapanış",
+  "closedNow": "Şu an kapalı",
+  "opensAt": "açılış",
+  "closedToday": "Bugün kapalı",
+  "days": {
+    "mo": "Pazartesi",
+    "tu": "Salı",
+    "we": "Çarşamba",
+    "th": "Perşembe",
+    "fr": "Cuma",
+    "sa": "Cumartesi",
+    "su": "Pazar"
+  }
+},
   };
+
+  // A design can override any text by defining window.COPY before this script.
+  Object.keys(window.COPY || {}).forEach(function (l) { Object.assign(T[l], window.COPY[l]); });
 
   var DAY_KEYS = ["su", "mo", "tu", "we", "th", "fr", "sa"];
   var saved = null;
   try { saved = localStorage.getItem("lang"); } catch (e) {}
-  var lang = saved || ((navigator.language || "").slice(0, 2) === "en" ? "en" : "de");
+  var browser = (navigator.language || "").slice(0, 2);
+  var lang = saved || (browser === "en" || browser === "tr" ? browser : "de");
   if (!T[lang]) lang = "de";
 
   function get(obj, path) {
@@ -105,9 +177,7 @@
       if (v) el.textContent = v;
     });
     document.documentElement.lang = lang;
-    var btn = document.getElementById("lang-toggle");
-    btn.textContent = T[lang].langBtn;
-    btn.setAttribute("aria-label", T[lang].langLabel);
+    document.getElementById("lang-toggle").value = lang;
   }
 
   function renderHours() {
@@ -174,13 +244,20 @@
     document.getElementById("notice").hidden = !P.notice;
     document.getElementById("draft-banner").hidden = !P.draft;
     document.getElementById("year").textContent = new Date().getFullYear();
-    document.title = P.name + " – " + (lang === "de" ? "Kinderarzt in Berlin" : "Paediatrician in Berlin");
+    document.title = P.name + " – " + { de: "Kinderarzt in Berlin", en: "Paediatrician in Berlin", tr: "Berlin'de çocuk doktoru" }[lang];
   }
 
-  function render() { renderI18n(); renderFields(); renderHours(); renderStatus(); setupLinks(); }
+  function render() { renderI18n(); renderFields(); renderHours(); renderStatus(); setupLinks(); document.dispatchEvent(new CustomEvent("rendered", { detail: { lang: lang } })); }
 
-  document.getElementById("lang-toggle").addEventListener("click", function () {
-    lang = lang === "de" ? "en" : "de";
+  // Turn the toggle button into a three-language menu.
+  var picker = document.createElement("select");
+  picker.id = "lang-toggle";
+  picker.className = "lang";
+  picker.setAttribute("aria-label", "Sprache / Language / Dil");
+  [["de", "Deutsch"], ["en", "English"], ["tr", "Türkçe"]].forEach(function (o) { picker.add(new Option(o[1], o[0])); });
+  document.getElementById("lang-toggle").replaceWith(picker);
+  picker.addEventListener("change", function () {
+    lang = picker.value;
     try { localStorage.setItem("lang", lang); } catch (e) {}
     render();
   });
